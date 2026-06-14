@@ -1,0 +1,2 @@
+com.aiAppBuilder.common_lib.common_lib.security.SharedSecurityAutoConfiguration
+com.aiAppBuilder.common_lib.common_lib.error.SharedExceptionAutoConfiguration
