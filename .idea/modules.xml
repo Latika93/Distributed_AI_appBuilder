@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/distributes_aiAppBuilder.iml" filepath="$PROJECT_DIR$/.idea/distributes_aiAppBuilder.iml" />
+      <module fileurl="file://$PROJECT_DIR$/workspace-service/workspace-service.iml" filepath="$PROJECT_DIR$/workspace-service/workspace-service.iml" />
     </modules>
   </component>
 </project>
