@@ -136,19 +136,9 @@
 			<scope>test</scope>
 		</dependency>
 		<dependency>
-			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-starter-webmvc-test</artifactId>
-			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>com.aiAppBuilder.common-lib</groupId>
-			<artifactId>common-lib</artifactId>
-		</dependency>
-		<dependency>
 			<groupId>com.aiAppBuilder.common-lib</groupId>
 			<artifactId>common-lib</artifactId>
 			<version>1.0.0</version>
-			<scope>compile</scope>
 		</dependency>
 	</dependencies>
 	<dependencyManagement>

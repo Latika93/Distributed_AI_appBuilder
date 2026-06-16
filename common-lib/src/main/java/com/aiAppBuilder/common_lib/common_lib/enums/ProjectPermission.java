@@ -3,6 +3,9 @@ package com.aiAppBuilder.common_lib.common_lib.enums;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 
+import lombok.Getter;
+import lombok.RequiredArgsConstructor;
+
 @RequiredArgsConstructor
 @Getter
 public enum ProjectPermission {

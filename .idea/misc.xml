@@ -4,20 +4,13 @@
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
-        <option value="$PROJECT_DIR$/common-lib/common-lib/pom.xml" />
-        <option value="$PROJECT_DIR$/api-gateway/api-gateway/pom.xml" />
-        <option value="$PROJECT_DIR$/config-service/config-service/pom.xml" />
-        <option value="$PROJECT_DIR$/account-service/account-service/pom.xml" />
-        <option value="$PROJECT_DIR$/discovery-service/discovery-service/pom.xml" />
-        <option value="$PROJECT_DIR$/workspace-service/workspace-service/pom.xml" />
-        <option value="$PROJECT_DIR$/intelligence-service/intelligence-service/pom.xml" />
         <option value="$PROJECT_DIR$/common-lib/pom.xml" />
         <option value="$PROJECT_DIR$/api-gateway/pom.xml" />
-        <option value="$PROJECT_DIR$/account-service/pom.xml" />
         <option value="$PROJECT_DIR$/config-service/pom.xml" />
+        <option value="$PROJECT_DIR$/account-service/pom.xml" />
         <option value="$PROJECT_DIR$/discovery-service/pom.xml" />
-        <option value="$PROJECT_DIR$/intelligence-service/pom.xml" />
         <option value="$PROJECT_DIR$/workspace-service/pom.xml" />
+        <option value="$PROJECT_DIR$/intelligence-service/pom.xml" />
       </list>
     </option>
   </component>
